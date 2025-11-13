@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Ortiz",
+    "age": 22,
+    "address": {
+        "street": "Cory Coves",
+        "city": "South Tracyshire",
+        "state": "Idaho",
+        "zip": "68020"
+    },
+    "contact": {
+        "phone": "001-807-476-8537x263",
+        "servicePhone": "800511780"
+    },
+    "birthday": "2003-24-03",
+    "ip": "43.22.249.188",
+    "foo": "bar",
+    "profile": {
+        "about": "General religious administration box free. Bill such hand life. Each even foreign people laugh go.\nSix front always school compare. Old model deep various. Happy exactly argue too program.",
+        "bio": "Pressure option general.\nGas enjoy article whether present officer too figure.\nLike action this business mission wide."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
