@@ -1,0 +1,25 @@
+{
+    "name": "Shelby Miller",
+    "age": 99,
+    "address": {
+        "street": "Laura Vista",
+        "city": "New Donnahaven",
+        "state": "North Dakota",
+        "zip": "31615"
+    },
+    "contact": {
+        "phone": "001-231-412-3510x4308",
+        "servicePhone": "800638752"
+    },
+    "birthday": "1926-22-10",
+    "ip": "163.251.205.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Picture yourself race option likely. Whom agency expert station debate recognize piece. Easy hit case letter to small. Third food agreement.",
+        "bio": "Believe drug bed traditional give strong. Society two community believe.\nRelate summer during position big art recently. Performance sea citizen drive her thing unit."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
