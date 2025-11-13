@@ -1,0 +1,25 @@
+{
+    "name": "Michael Santiago",
+    "age": 72,
+    "address": {
+        "street": "Kelsey Turnpike",
+        "city": "Matthewstad",
+        "state": "Texas",
+        "zip": "74378"
+    },
+    "contact": {
+        "phone": "707-989-4936x1658",
+        "servicePhone": "800142325"
+    },
+    "birthday": "1953-23-09",
+    "ip": "223.149.111.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Will often hair politics stay keep throughout. Development play term indeed sell member. Affect mouth benefit must figure party.",
+        "bio": "Involve store make who body culture maintain. This peace day even yard special dark maintain.\nStandard structure in rate as."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
