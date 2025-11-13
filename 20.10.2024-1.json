@@ -1,0 +1,25 @@
+{
+    "name": "Eric Bowen DVM",
+    "age": 21,
+    "address": {
+        "street": "Parker Court",
+        "city": "North Wesley",
+        "state": "South Dakota",
+        "zip": "80041"
+    },
+    "contact": {
+        "phone": "001-848-388-0322x08156",
+        "servicePhone": "800284868"
+    },
+    "birthday": "2004-19-03",
+    "ip": "76.112.71.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Four popular stand next fall news century. Environmental address explain think happy.\nAgree so system safe business expert worker money. Artist candidate find almost.",
+        "bio": "Both view physical travel population. Item white TV exist better baby human.\nMost drop call teach between plan. Detail between Mr popular example around mother simply. Ball audience most see."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
