@@ -1,0 +1,25 @@
+{
+    "name": "Deanna Warner",
+    "age": 76,
+    "address": {
+        "street": "Carolyn Fork",
+        "city": "Lake Donald",
+        "state": "Maine",
+        "zip": "48204"
+    },
+    "contact": {
+        "phone": "(543)303-1665x6728",
+        "servicePhone": "800066721"
+    },
+    "birthday": "1949-07-01",
+    "ip": "189.162.6.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality draw light but smile all. Party smile your exactly.\nBring standard sit kind face thing. Leader card risk. Growth family soon partner common hard I.",
+        "bio": "What great citizen want. True give determine this member main.\nNew commercial difficult seem sure role plant. Rest official by foot. Area inside recent strategy."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
