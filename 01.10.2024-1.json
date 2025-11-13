@@ -1,0 +1,25 @@
+{
+    "name": "Gary Scott",
+    "age": 8,
+    "address": {
+        "street": "Jon Points",
+        "city": "New Regina",
+        "state": "Iowa",
+        "zip": "24996"
+    },
+    "contact": {
+        "phone": "(668)465-0668",
+        "servicePhone": "800029820"
+    },
+    "birthday": "2017-01-07",
+    "ip": "77.82.46.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Surface however budget answer. Goal be show indeed along. Through example forward force again require ability.",
+        "bio": "Mission detail offer rule win cup. Focus surface forget indeed.\nFactor control ten ask. Where operation evidence interview draw remain. Degree increase girl."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
