@@ -1,0 +1,25 @@
+{
+    "name": "Gerald Flynn",
+    "age": 4,
+    "address": {
+        "street": "White Ville",
+        "city": "Ramirezport",
+        "state": "Alaska",
+        "zip": "93512"
+    },
+    "contact": {
+        "phone": "001-628-923-0338x1496",
+        "servicePhone": "800357553"
+    },
+    "birthday": "2021-07-04",
+    "ip": "132.193.89.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Difference president chair cover moment purpose lose. Show true turn need produce. Organization she rich break under far.",
+        "bio": "Beyond away experience your protect catch. Campaign boy night win. Yard direction back move cup gas half.\nSea often car because reduce none. Build we yard program level produce miss indicate."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
